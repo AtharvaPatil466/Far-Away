@@ -1,34 +1,34 @@
 {
   "anchor": {
-    "attested_head": "c956c2381e800add515677b8b3ee1465772a2cc5f2bb2fe5dbbfd58468192512",
-    "current_head": "c956c2381e800add515677b8b3ee1465772a2cc5f2bb2fe5dbbfd58468192512",
-    "detail": "chain head attested by https://github.com/AtharvaPatil466/Far-Away/actions/runs/47359407450",
+    "attested_head": "8731ccbbe1a97fb704913ba99ece615734c460c269b2aa59ebd4a9099d42ee64",
+    "current_head": "8731ccbbe1a97fb704913ba99ece615734c460c269b2aa59ebd4a9099d42ee64",
+    "detail": "chain head attested by https://github.com/AtharvaPatil466/Far-Away/actions/runs/47537818159",
     "head_matches": true,
     "receipt": {
-      "chain_head": "c956c2381e800add515677b8b3ee1465772a2cc5f2bb2fe5dbbfd58468192512",
+      "chain_head": "8731ccbbe1a97fb704913ba99ece615734c460c269b2aa59ebd4a9099d42ee64",
       "repo": "AtharvaPatil466/Far-Away",
-      "run_id": "47359407450",
-      "server_time": "2026-12-04T14:57:28+00:00",
-      "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/47359407450"
+      "run_id": "47537818159",
+      "server_time": "2026-12-05T15:43:32+00:00",
+      "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/47537818159"
     },
-    "run_id": "47359407450",
-    "server_time": "2026-12-04T14:57:28+00:00",
+    "run_id": "47537818159",
+    "server_time": "2026-12-05T15:43:32+00:00",
     "stale_after_hours": 48,
     "state": "verified",
-    "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/47359407450"
+    "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/47537818159"
   },
   "chain_intact": true,
   "freshness": {
-    "last_commit_at": "2026-12-04T14:57:28.584266+00:00",
-    "last_poll_at": "2026-12-04T14:57:28.594492+00:00",
+    "last_commit_at": "2026-12-05T15:43:31.957455+00:00",
+    "last_poll_at": "2026-12-05T15:43:31.969892+00:00",
     "poll_cadence_hours": 24,
     "stale_after_hours": 48,
     "state": "ingesting"
   },
   "monotonic": true,
-  "pending": 20,
-  "predictions": 1609,
+  "pending": 21,
+  "predictions": 1621,
   "reason": "",
   "scoreable": true,
-  "settled": 1589
+  "settled": 1600
 }
