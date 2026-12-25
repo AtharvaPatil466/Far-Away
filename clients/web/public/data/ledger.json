@@ -1,34 +1,34 @@
 {
   "anchor": {
-    "attested_head": "6e0a05268dbeb8f6ce2040a82c4c3ccb9219ef7a68e935e51f790a2c268199aa",
-    "current_head": "6e0a05268dbeb8f6ce2040a82c4c3ccb9219ef7a68e935e51f790a2c268199aa",
-    "detail": "chain head attested by https://github.com/AtharvaPatil466/Far-Away/actions/runs/51599820960",
+    "attested_head": "6d09199fbf95b6d77e3e84b7b9872223031dc102f79c517e6b520c8d9061cec4",
+    "current_head": "6d09199fbf95b6d77e3e84b7b9872223031dc102f79c517e6b520c8d9061cec4",
+    "detail": "chain head attested by https://github.com/AtharvaPatil466/Far-Away/actions/runs/51795876130",
     "head_matches": true,
     "receipt": {
-      "chain_head": "6e0a05268dbeb8f6ce2040a82c4c3ccb9219ef7a68e935e51f790a2c268199aa",
+      "chain_head": "6d09199fbf95b6d77e3e84b7b9872223031dc102f79c517e6b520c8d9061cec4",
       "repo": "AtharvaPatil466/Far-Away",
-      "run_id": "51599820960",
-      "server_time": "2026-12-24T14:00:00+00:00",
-      "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/51599820960"
+      "run_id": "51795876130",
+      "server_time": "2026-12-25T13:57:38+00:00",
+      "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/51795876130"
     },
-    "run_id": "51599820960",
-    "server_time": "2026-12-24T14:00:00+00:00",
+    "run_id": "51795876130",
+    "server_time": "2026-12-25T13:57:38+00:00",
     "stale_after_hours": 48,
     "state": "verified",
-    "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/51599820960"
+    "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/51795876130"
   },
   "chain_intact": true,
   "freshness": {
-    "last_commit_at": "2026-12-24T14:00:00.006912+00:00",
-    "last_poll_at": "2026-12-24T14:00:00.025447+00:00",
+    "last_commit_at": "2026-12-25T13:57:38.018650+00:00",
+    "last_poll_at": "2026-12-25T13:57:38.031988+00:00",
     "poll_cadence_hours": 24,
     "stale_after_hours": 48,
     "state": "ingesting"
   },
   "monotonic": true,
   "pending": 26,
-  "predictions": 1875,
+  "predictions": 1887,
   "reason": "",
   "scoreable": true,
-  "settled": 1849
+  "settled": 1861
 }
