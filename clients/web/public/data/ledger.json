@@ -1,34 +1,34 @@
 {
   "anchor": {
-    "attested_head": "8f7abb26ed2509c530faf510989146648f959d2ba632ee13f491a044e6653954",
-    "current_head": "8f7abb26ed2509c530faf510989146648f959d2ba632ee13f491a044e6653954",
-    "detail": "chain head attested by https://github.com/AtharvaPatil466/Far-Away/actions/runs/53155864262",
+    "attested_head": "2bc527791b87d0676c01007f64a71f71f619d913b39d845b7bf831da4a1fe135",
+    "current_head": "2bc527791b87d0676c01007f64a71f71f619d913b39d845b7bf831da4a1fe135",
+    "detail": "chain head attested by https://github.com/AtharvaPatil466/Far-Away/actions/runs/53306301473",
     "head_matches": true,
     "receipt": {
-      "chain_head": "8f7abb26ed2509c530faf510989146648f959d2ba632ee13f491a044e6653954",
+      "chain_head": "2bc527791b87d0676c01007f64a71f71f619d913b39d845b7bf831da4a1fe135",
       "repo": "AtharvaPatil466/Far-Away",
-      "run_id": "53155864262",
-      "server_time": "2027-01-01T15:03:48+00:00",
-      "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/53155864262"
+      "run_id": "53306301473",
+      "server_time": "2027-01-02T13:50:47+00:00",
+      "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/53306301473"
     },
-    "run_id": "53155864262",
-    "server_time": "2027-01-01T15:03:48+00:00",
+    "run_id": "53306301473",
+    "server_time": "2027-01-02T13:50:47+00:00",
     "stale_after_hours": 48,
     "state": "verified",
-    "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/53155864262"
+    "url": "https://github.com/AtharvaPatil466/Far-Away/actions/runs/53306301473"
   },
   "chain_intact": true,
   "freshness": {
-    "last_commit_at": "2027-01-01T15:03:48.321777+00:00",
-    "last_poll_at": "2027-01-01T15:03:48.334995+00:00",
+    "last_commit_at": "2027-01-02T13:50:47.457619+00:00",
+    "last_poll_at": "2027-01-02T13:50:47.476445+00:00",
     "poll_cadence_hours": 24,
     "stale_after_hours": 48,
     "state": "ingesting"
   },
   "monotonic": true,
   "pending": 18,
-  "predictions": 1958,
+  "predictions": 1971,
   "reason": "",
   "scoreable": true,
-  "settled": 1940
+  "settled": 1953
 }
